@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HayMosh Hotel - Luxury Accommodations</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+    <!-- Header -->
+<header class="header">
+  <div class="container">
+    <nav class="nav">
+      <h1 class="logo playfair">HayMosh Hotel</h1>
+
+      <!-- Nav Links -->
+      <div class="nav-links" id="navLinks">
+        <a href="#hero">Home</a>
+        <a href="#rooms">Rooms</a>
+        <a href="#amenities">Amenities</a>
+        <a href="#contact">Contact</a>
+        <button class="btn-primary" onclick="openBookingModal()">Book Now</button>
+      </div>
+
+      <!-- Hamburger button -->
+      <button class="hamburger" id="hamburger"
+              aria-label="Toggle navigation"
+              aria-controls="navLinks"
+              aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </div>
+</header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="playfair">Welcome to<br>HayMosh Hotel</h1>
+                <p>Experience luxury and comfort in the heart of paradise. Where every moment becomes a cherished memory.</p>
+                
+                <div class="booking-widget">
+                    <div class="booking-form">
+                        <div class="form-group">
+                            <label>Check-in</label>
+                            <input type="date" id="heroCheckIn">
+                        </div>
+                        <div class="form-group">
+                            <label>Check-out</label>
+                            <input type="date" id="heroCheckOut">
+                        </div>
+                        <div class="form-group">
+                            <label>Guests</label>
+                            <select id="heroGuests">
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                            </select>
+                        </div>
+                        <button class="btn-secondary" onclick="checkAvailability()">Check Availability</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="playfair">Our Rooms</h2>
+                <p>Choose from our carefully designed rooms and suites, each offering unique amenities and breathtaking views.</p>
+            </div>
+
+            <div class="rooms-grid" id="roomsGrid">
+                <!-- Rooms will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section id="amenities" class="section bg-gray">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="playfair">Hotel Amenities</h2>
+                <p>Discover our world-class facilities designed to make your stay unforgettable.</p>
+            </div>
+
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i data-lucide="wifi"></i>
+                    </div>
+                    <h3 class="amenity-title">Free WiFi</h3>
+                    <p>High-speed internet throughout the hotel</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i data-lucide="car"></i>
+                    </div>
+                    <h3 class="amenity-title">Valet Parking</h3>
+                    <p>Complimentary valet parking service</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i data-lucide="coffee"></i>
+                    </div>
+                    <h3 class="amenity-title">24/7 Room Service</h3>
+                    <p>Gourmet dining delivered to your room</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i data-lucide="waves"></i>
+                    </div>
+                    <h3 class="amenity-title">Infinity Pool</h3>
+                    <p>Stunning rooftop pool with city views</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i data-lucide="dumbbell"></i>
+                    </div>
+                    <h3 class="amenity-title">Fitness Center</h3>
+                    <p>State-of-the-art gym equipment</p>
+                </div>
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i data-lucide="utensils"></i>
+                    </div>
+                    <h3 class="amenity-title">Fine Dining</h3>
+                    <p>Award-winning restaurant and bar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2 class="playfair">Guest Reviews</h2>
+                <p>See what our guests say about their experience at HayMosh Hotel.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Absolutely stunning hotel with exceptional service. The ocean view was breathtaking!"</p>
+                    <div>
+                        <p class="testimonial-author">Sarah Johnson</p>
+                        <p class="testimonial-location">New York, USA</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Perfect for our family vacation. The staff went above and beyond to make our stay memorable."</p>
+                    <div>
+                        <p class="testimonial-author">Michael Chen</p>
+                        <p class="testimonial-location">Toronto, Canada</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                        <span class="star">★</span>
+                    </div>
+                    <p class="testimonial-text">"Beautiful rooms, amazing amenities, and incredible food. Will definitely return!"</p>
+                    <div>
+                        <p class="testimonial-author">Emma Wilson</p>
+                        <p class="testimonial-location">London, UK</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section bg-gray">
+        <div class="container">
+            <div class="contact-grid">
+                <div>
+                    <h2 class="playfair" style="font-size: 2.5rem; margin-bottom: 1.5rem;">Contact Us</h2>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i data-lucide="map-pin"></i>
+                            <span>123 Paradise Avenue, HayMosh City, RC 12345</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="phone"></i>
+                            <span>+234 912 276 1580</span>
+                        </div>
+                        <div class="contact-item">
+                            <i data-lucide="mail"></i>
+                            <span>Ibrahimfridaous11@gmail.com</span>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" onsubmit="submitContactForm(event)">
+                        <div class="form-row">
+                            <input type="text" placeholder="Your Name" required>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <input type="text" placeholder="Subject" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn-primary">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="contact-map">
+                    <img src="contact-sec.jpeg" alt="Hotel Location">
+                    <div class="map-overlay">
+                        <div>
+                            <i data-lucide="map-pin" style="width: 48px; height: 48px; margin-bottom: 0.5rem;"></i>
+                            <p style="font-weight: 600;">Find us here</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3 class="playfair" style="font-size: 1.5rem; margin-bottom: 1rem;">HayMosh Hotel</h3>
+                    <p>Your perfect getaway destination with luxury accommodations and world-class service.</p>
+                    <button class="btn-primary" onclick="openBookingModal()" style="margin-top: 1rem;">Book Now</button>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="#hero">Home</a>
+                    <a href="#rooms">Rooms</a>
+                    <a href="#amenities">Amenities</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <p>Room Service</p>
+                    <p>Concierge</p>
+                    <p>Spa & Wellness</p>
+                    <p>Business Center</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 HayMosh Hotel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title playfair">Book Your Stay</h2>
+                <button class="close-btn" onclick="closeBookingModal()">&times;</button>
+            </div>
+            
+            <form onsubmit="submitBooking(event)" class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Check-in</label>
+                        <input type="date" id="checkIn" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Check-out</label>
+                        <input type="date" id="checkOut" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <select id="guests">
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label>Room Type</label>
+                    <select id="roomType" required>
+                        <option value="">Select a room</option>
+                        <option value="Deluxe Ocean Suite">Deluxe Ocean Suite - $299/night</option>
+                        <option value="Executive Business Room">Executive Business Room - $199/night</option>
+                        <option value="Family Garden Villa">Family Garden Villa - $399/night</option>
+                    </select>
+                </div>
+                
+                <input type="text" id="guestName" placeholder="Full Name" required>
+                <input type="email" id="guestEmail" placeholder="Email" required>
+                <input type="tel" id="guestPhone" placeholder="Phone Number" required>
+                
+                <button type="submit" class="btn-primary">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
