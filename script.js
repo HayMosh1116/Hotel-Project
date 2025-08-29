@@ -29,13 +29,14 @@ document.addEventListener('DOMContentLoaded', () => {
       navLinks.classList.remove('open');
       hamburger.classList.remove('active');
       hamburger.setAttribute('aria-expanded', 'false');
+
     }
   });
 });
 // Initialize Lucide icons
         lucide.createIcons();
 
-        // Room data
+        // Room data da
         const rooms = [
             {
                 name: "Deluxe Ocean Suite",
